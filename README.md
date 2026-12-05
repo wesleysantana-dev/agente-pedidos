@@ -1,7 +1,7 @@
 # Agente de IA para Atendimento e Consulta de Pedidos
 
 Agente conversacional em português que consulta pedidos, lista histórico, cancela pedidos em processamento e
-encaminha casos complexos para um humano. Usa **Claude (tool use)** + **FastAPI** + **SQLite**.
+encaminha casos complexos para um humano. Usa **Gemini (tool use)** + **FastAPI** + **ProstSql**.
 
 ## Arquitetura
 
